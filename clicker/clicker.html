@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cookie clicker</title>
+  </head>
+  <body>
+    <h1 id="header">Welcome to JavaScript</h1>
+    <p>Score: <span id="score"></span></p>
+    <button id="btn">Click to earn score</button>
+    <script>
+      var score = 0;
+
+      var score_display = document.getElementById("score");
+
+      score_display.innerHTML = score;
+
+      var button = document.getElementById("btn");
+
+      button.addEventListener("click", () => {
+        score++;
+        
+        score_display.innerHTML = score;
+      });
+    </script>
+  </body>
+</html>
